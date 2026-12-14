@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gltf-budget"
+version = "0.1.0"
+description = "Zero-dependency glTF 2.0 and GLB performance budget checker for Blender, Godot, Three.js, Roblox, and AI-3D asset pipelines."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "Rasmi Ranjan Sahoo" },
+]
+keywords = [
+    "gltf",
+    "glb",
+    "3d",
+    "blender",
+    "godot",
+    "performance-budget",
+    "ci",
+    "assets",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Multimedia :: Graphics :: 3D Modeling",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/rasmis1235/gltf-budget-py"
+Repository = "https://github.com/rasmis1235/gltf-budget-py"
+Issues = "https://github.com/rasmis1235/gltf-budget-py/issues"
+
+[project.scripts]
+gltf-budget = "gltf_budget.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
